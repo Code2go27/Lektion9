@@ -1,0 +1,1 @@
+print("Du skal betala", int(89*3), "kr")
